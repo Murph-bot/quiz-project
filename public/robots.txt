@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://quiz-knight.lovable.app/sitemap.xml
+Sitemap: https://quizknight.pithelo.com/sitemap.xml

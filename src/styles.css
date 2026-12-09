@@ -202,6 +202,9 @@ a { text-decoration: none; }
 .large .emblem-swords { width: 34px; height: 34px; top: 18px; left: 15px; }
 .header-actions { display: flex; gap: 12px; align-items: center; color: var(--muted-foreground); }
 .header-actions button { font-size: 12px; }
+.icon-accessible { color: var(--foreground); }
+.icon-accessible svg { color: currentColor; }
+.icon-accessible:hover { color: var(--foreground); background: var(--accent); }
 .live-label { display: flex; gap: 8px; align-items: center; font-size: 10px; font-weight: 600; margin-right: 25px; }
 .live-label i, .panel-foot i { width: 6px; height: 6px; background: var(--primary); border-radius: 50%; }
 .entry-stage { max-width: 1080px; margin: auto; padding: 54px 36px 32px; }
