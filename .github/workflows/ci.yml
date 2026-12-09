@@ -24,6 +24,9 @@ jobs:
       - run: bun install --frozen-lockfile
       - run: bash scripts/check-repo-hygiene.sh
       - run: bun run test
+        env:
+          SUPABASE_URL: https://your-project.supabase.co
+          SUPABASE_PUBLISHABLE_KEY: your-publishable-key
       - run: bun run build
 
   gitleaks:
