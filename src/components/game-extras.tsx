@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { QRCodeSVG } from 'qrcode.react';
 import { Check, Link2 } from 'lucide-react';
-import knight from '@/assets/knight.png.asset.json';
+import { knightMascot } from '@/assets/knight';
 import { Button } from '@/components/ui/button';
 import type { Ranking } from '@/lib/game';
 
@@ -35,7 +35,7 @@ export function LobbyShare({ code }: { code: string }) {
   useEffect(() => setUrl(`${window.location.origin}/?join=${code}`), [code]);
   if (!url) return null;
   return <div className="lobby-share">
-    <div className="qr-frame"><QRCodeSVG value={url} size={152} level="H" bgColor="transparent" fgColor="currentColor" imageSettings={{ src: knight.url, height: 34, width: 34, excavate: true }} /></div>
+    <div className="qr-frame"><QRCodeSVG value={url} size={152} level="H" bgColor="transparent" fgColor="currentColor" imageSettings={{ src: knightMascot.png, height: 34, width: 34, excavate: true }} /></div>
     <div><strong>Scan to join</strong><p>Point a phone camera here — the room code fills in automatically.</p>
       <Button variant="outline" onClick={async () => { try { await navigator.clipboard.writeText(url); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch { /* clipboard blocked */ } }}>{copied ? <Check /> : <Link2 />} {copied ? 'Link copied' : 'Copy invite link'}</Button></div>
   </div>;
