@@ -15,13 +15,18 @@ import knight from '@/assets/knight.png.asset.json';
 
 export const Route = createFileRoute("/")({
   staticData: { sitemap: true },
-  head: () => ({ meta: [
-    { title: 'Quiz_Knight — The last guess standing' },
-    { name: 'description', content: 'Gather your friends for live numeric trivia, sudden-death eliminations and a final-four showdown. Host or join a Quiz_Knight room.' },
-    { property: 'og:title', content: 'Quiz_Knight — The last guess standing' },
-    { property: 'og:description', content: 'One room. Your friends. Only one Quiz Knight. Join the live trivia elimination game.' },
-    { property: 'og:type', content: 'website' }, { name: 'twitter:card', content: 'summary_large_image' },
-  ] }),
+  head: () => ({
+    meta: [
+      { title: 'Quiz_Knight — The last guess standing' },
+      { name: 'description', content: 'Gather your friends for live numeric trivia, sudden-death eliminations and a final-four showdown. Host or join a Quiz_Knight room.' },
+      { property: 'og:title', content: 'Quiz_Knight — The last guess standing' },
+      { property: 'og:description', content: 'One room. Your friends. Only one Quiz Knight. Join the live trivia elimination game.' },
+      { property: 'og:url', content: 'https://quizknight.pithelo.com/' },
+      { property: 'og:type', content: 'website' },
+      { name: 'twitter:card', content: 'summary_large_image' },
+    ],
+    links: [{ rel: 'canonical', href: 'https://quizknight.pithelo.com/' }],
+  }),
   component: Index,
 });
 
